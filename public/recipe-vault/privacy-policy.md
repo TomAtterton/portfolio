@@ -13,19 +13,24 @@ The Service Provider may also use the information you provided them to contact y
 
 In addition, the Application may collect certain information automatically, including, but not limited to, the type of mobile device you use, your mobile devices unique device ID, the IP address of your mobile device, your mobile operating system, the type of mobile Internet browsers you use, and information about the way you use the Application.
 
-**Does the Application collect precise real time location information of the device?**
+**Does the Application collect location information?**
 
-This Application does not gather precise information about the location of your mobile device.
+No. The Application does not request access to your device's location and does not collect precise or approximate location data.
 
-This Application collects your device's location, which helps the Service Provider determine your approximate geographical location and make use of in below ways:
+**AI recipe features**
 
-*   Geolocation Services: The Service Provider utilizes location data to provide features such as personalized content, relevant recommendations, and location-based services.
-*   Analytics and Improvements: Aggregated and anonymized location data helps the Service Provider to analyze user behavior, identify trends, and improve the overall performance and functionality of the Application.
-*   Third-Party Services: Periodically, the Service Provider may transmit anonymized location data to external services. These services assist them in enhancing the Application and optimizing their offerings.
+Some premium features use OpenAI to turn your content into a structured recipe or a tidied shopping list. When you use them, the Application sends OpenAI only what that feature needs:
+
+*   Recipe text you import, such as a recipe web page, a shared document or a social media caption or description.
+*   Text read from a photo you scan. The text is read on your device; the photo itself is not sent.
+*   The audio track of a social media cooking video you import, so it can be transcribed.
+*   The items on a shopping list you ask the Application to tidy.
+
+OpenAI processes this content to return the result to the Application. It is not used to identify you, and under OpenAI's API terms it is not used to train their models. To enforce fair-use limits, the Application counts how many AI requests each account makes per day.
 
 **Do third parties see and/or have access to information obtained by the Application?**
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+Apart from the content you choose to send to the AI features described above, only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
 
 Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
 
@@ -33,6 +38,7 @@ Please note that the Application utilizes third-party services that have their o
 *   [Expo](https://expo.io/privacy)
 *   [Sentry](https://sentry.io/privacy/)
 *   [RevenueCat](https://www.revenuecat.com/privacy)
+*   [OpenAI](https://openai.com/policies/privacy-policy/)
 
 The Service Provider may disclose User Provided and Automatically Collected Information:
 
@@ -62,7 +68,7 @@ The Service Provider are concerned about safeguarding the confidentiality of you
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of 2024-07-17
+This privacy policy is effective as of 2026-12-13
 
 **Your Consent**
 
